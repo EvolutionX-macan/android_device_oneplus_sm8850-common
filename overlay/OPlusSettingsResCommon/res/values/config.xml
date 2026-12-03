@@ -6,4 +6,7 @@
 <resources>
     <!-- Max network scan search time in seconds -->
     <integer name="config_network_scan_helper_max_search_time_sec">254</integer>
+
+    <!-- The number of vibration intensity levels supported by the device. -->
+    <integer name="config_vibration_supported_intensity_levels">3</integer>
 </resources>
