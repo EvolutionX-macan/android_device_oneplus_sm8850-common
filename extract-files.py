@@ -101,7 +101,7 @@ blob_fixups: blob_fixups_user_type = {
         .add_line_if_missing('libQnnHtpV81Stub.so')
         .add_line_if_missing('libQnnGpu.so'),
     'vendor/etc/sensors/hals.conf': blob_fixup()
-        .regex_replace(r'sensors\.qsh\.so', 'sensors.fusionlight.so'),
+        .regex_replace(r'sensors\.qsh\.so', 'sensors.oplus.so'),
     (
         'vendor/etc/media_codecs_canoe_sku3.xml',
         'vendor/etc/media_codecs_canoe_v2.xml',
